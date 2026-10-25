@@ -26,7 +26,7 @@ I engineer the lightweight, robust, and sovereign utilities that help other buil
 The core stack I use to craft fast, portable utilities and modern user interfaces for projects like **Scutum**.
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=go,vue,docker,bash,linux,github" />
+  <img src="https://skillicons.dev/icons?i=go,react,docker,bash,linux,github" />
 </p>
 
 ---
